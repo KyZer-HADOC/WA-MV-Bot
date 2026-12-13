@@ -1,7 +1,7 @@
 {
   "name": "wa-mv-bot",
   "version": "1.2.0",
-  "description": "WhatsApp movie request bot with lightweight SinhalaSub metadata search and reply-to-select flow",
+  "description": "WhatsApp Movie Request Bot",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -18,5 +18,8 @@
     "dotenv": "^16.4.7",
     "pino": "^9.6.0",
     "qrcode-terminal": "^0.12.0"
+  },
+  "overrides": {
+    "libsignal": "6.0.1"
   }
 }
